@@ -30,12 +30,12 @@
   },
   "dependencies": {
     "@noble/hashes": "^2.4.0",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.2",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "@webgpu/types": "^0.1.74",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
